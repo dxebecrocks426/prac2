@@ -1,0 +1,23 @@
+[package]
+name = "settlement-relayer-tests"
+version = "0.1.0"
+edition = "2021"
+
+[[test]]
+name = "integration_test"
+path = "integration_test.rs"
+
+[dependencies]
+anchor-client = "0.29.0"
+anchor-lang = "0.29.0"
+anchor-spl = "0.29.0"
+solana-sdk = "1.18"
+solana-client = "1.18"
+solana-program = "1.18"
+spl-token = "4.0"
+spl-associated-token-account = "2.3"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
